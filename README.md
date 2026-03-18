@@ -24,8 +24,11 @@ My interests lie in systems programming and building technology that can serve t
 • Built a Legal Document Demystifier project in a team aimed at making complex legal documents easier to understand
 
 • EWTCS – Hospital Management System
+
   Role        Collaborator (College Project)
+  
   Period      2025 – Present
+  
   Tech        Full-stack web, Java, MySQL
     Collaborated on a hospital & medical college management system
     Contributed to core modules and system architecture
