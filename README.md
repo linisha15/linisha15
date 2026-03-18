@@ -18,8 +18,11 @@ My interests lie in systems programming and building technology that can serve t
 🚀 Experience
 
 • Active Open Source Contributor
+
 • Participant – Google Cloud Gen AI Exchange Hackathon (Top 10)
+
 • Built a Legal Document Demystifier project in a team aimed at making complex legal documents easier to understand
+
 • EWTCS – Hospital Management System
   Role        Collaborator (College Project)
   Period      2025 – Present
